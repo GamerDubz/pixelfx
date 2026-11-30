@@ -10,5 +10,17 @@
   "homepage": "https://github.com/patch-gg/pixelfx",
   "repository": "https://github.com/patch-gg/pixelfx",
   "license": "MIT",
-  "keywords": ["pixel-art", "vfx", "effects", "animation", "sprite-sheet", "gamedev", "canvas", "godot", "unity", "phaser"]
+  "keywords": [
+    "pixel-art",
+    "vfx",
+    "effects",
+    "animation",
+    "sprite-sheet",
+    "gamedev",
+    "canvas",
+    "godot",
+    "unity",
+    "phaser",
+    "agent-skills"
+  ]
 }
