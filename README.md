@@ -156,10 +156,14 @@ The body is yours to use too: `skeleton(pose)` gives you every joint of a pose i
 Primary entry: [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json).
 Add the marketplace, then install `pixelfx@pixelfx` (any agent that reads that file). Codex and Claude Code can use the same repo:
 
+**Codex**
+
 ```
 codex plugin marketplace add patch-gg/pixelfx
 codex plugin add pixelfx@pixelfx
 ```
+
+**Claude Code**
 
 ```
 /plugin marketplace add patch-gg/pixelfx
